@@ -1,4 +1,4 @@
-# Write a function that takes a list of list and returns the sum of all even list
+# Write a function that takes a list of list and returns the sum of all even list.
 
 def sum_even(list):
     total = 0
