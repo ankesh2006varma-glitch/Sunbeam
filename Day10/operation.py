@@ -1,6 +1,5 @@
 from database import get_connection
 
-
 # CREATE
 def insert_data():
     sensor_id = int(input("Enter Sensor ID : "))
