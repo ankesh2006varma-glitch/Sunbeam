@@ -1,3 +1,4 @@
+
 import mysql.connector
 
 def get_connection():
@@ -6,7 +7,7 @@ def get_connection():
         port="3307",
         user="root",
         password="Varma@2006",
-        database="smart_agriculture"
+        database="smart_home_monitoring"
     )
     return con
 
